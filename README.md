@@ -37,7 +37,7 @@ const joao = {
   <img src="assets/projeto-airflow.svg" width="49%" alt="Orquestração de robôs no Airflow" />
 </p>
 <p align="center">
-  <a href="https://aquiimobiliaria.com.br"><img src="assets/projeto-imobiliaria.svg" width="49%" alt="Sistema da Imobiliária Aqui" /></a>
+  <a href=""><img src="assets/projeto-imobiliaria.svg" width="49%" alt="Sistema da Imobiliária Aqui" /></a>
   <img src="assets/projeto-extensao.svg" width="49%" alt="Extensão para DocuSign e Tecimob" />
 </p>
 
